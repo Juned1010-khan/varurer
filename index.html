@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VARURER ROSÉ — The Rosé Elixir</title>
+    <!-- Google Fonts: Outfit for body/UI, Playfair Display for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Premium Loader -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <h1 class="loader-logo">VARURER</h1>
+            <div class="loader-bar-wrap">
+                <div id="loader-bar" class="loader-bar"></div>
+            </div>
+            <div id="loader-text" class="loader-text">0%</div>
+        </div>
+    </div>
+
+    <!-- Main App Container (Hidden initially until loaded) -->
+    <div id="app" class="app-hidden">
+        
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="#" class="nav-logo">VARURER</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">The Elixir</a>
+                <a href="#features" class="nav-link">Craftsmanship</a>
+                <a href="#preorder" class="btn btn-nav">Secure Allocation</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero" id="about">
+            <div class="hero-content">
+                <span class="hero-tagline">AN ESSENCE OF PURE LUXURY</span>
+                <h1 class="hero-title">VARURER ROSÉ</h1>
+                <p class="hero-subtitle">A delicate fusion of botanical rose extracts and silky velvet texture. Crafted for the senses.</p>
+                <div class="hero-actions">
+                    <a href="#scroll-sequence" class="btn btn-primary">Discover the Splash</a>
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <span class="mouse-icon">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="indicator-text">Scroll to Experience</span>
+            </div>
+        </header>
+
+        <!-- Interactive Scroll Sequence Section -->
+        <section id="scroll-sequence" class="scroll-sequence-section">
+            <div class="sticky-container">
+                <canvas id="animation-canvas"></canvas>
+                
+                <!-- Floating Narrative Layers -->
+                <div class="narrative-wrapper">
+                    <div class="narrative-card active" data-frame-start="0" data-frame-end="13">
+                        <div class="card-num">01 / Inception</div>
+                        <h2 class="card-title">Meticulously Crafted</h2>
+                        <p class="card-desc">An ultra-premium botanical formulation, engineered to redefine the luxury wellness experience from within.</p>
+                    </div>
+                    
+                    <div class="narrative-card" data-frame-start="14" data-frame-end="27">
+                        <div class="card-num">02 / The Splash</div>
+                        <h2 class="card-title">Sensory Velvet</h2>
+                        <p class="card-desc">As the liquid erupts, it releases a glossy, satin-like milk texture that represents the ultimate state of purity and elegance.</p>
+                    </div>
+                    
+                    <div class="narrative-card" data-frame-start="28" data-frame-end="40">
+                        <div class="card-num">03 / The Elixir</div>
+                        <h2 class="card-title">Pure Rosé Essence</h2>
+                        <p class="card-desc">Infused with luxury Bulgarian Rose extracts. Every drop holds a timeless promise of rejuvenation and exquisite luxury.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Grid Features Section -->
+        <section id="features" class="features-section">
+            <div class="section-container">
+                <span class="section-tagline">THE CRAFTSMANSHIP</span>
+                <h2 class="section-title">Anatomy of Elegance</h2>
+                
+                <div class="bento-grid">
+                    <div class="bento-item item-large">
+                        <div class="bento-bg"></div>
+                        <div class="bento-content">
+                            <span class="bento-tag">INGREDIENTS</span>
+                            <h3>Organic Bulgarian Rose</h3>
+                            <p>Hand-harvested at dawn, our rose essence is gently distilled to capture the volatile compounds responsible for deep wellness and skin rejuvenation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bento-item item-small">
+                        <div class="bento-bg"></div>
+                        <div class="bento-content">
+                            <span class="bento-tag">TEXTURE</span>
+                            <h3>Satin Silk Splash</h3>
+                            <p>A thick, luxurious micro-emulsion that melts upon touch, offering instant absorption and lasting radiance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bento-item item-small">
+                        <div class="bento-bg"></div>
+                        <div class="bento-content">
+                            <span class="bento-tag">NOTES</span>
+                            <h3>Rich Floral Bouquet</h3>
+                            <p>Top notes of sweet rose nectar, mid notes of wild botanicals, finished with a smooth, milky cream undertone.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bento-item item-medium">
+                        <div class="bento-bg"></div>
+                        <div class="bento-content">
+                            <span class="bento-tag">FORMULATION</span>
+                            <h3>Naturally Rejuvenating</h3>
+                            <p>Designed by master dermatologists and cosmetic chemists to stimulate natural cell regeneration, providing a timeless youthfulness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pre-order Section -->
+        <section id="preorder" class="preorder-section">
+            <div class="preorder-container">
+                <div class="preorder-content">
+                    <span class="preorder-tag">LIMITED RESERVATION</span>
+                    <h2>Secure Your Allocation</h2>
+                    <p>Due to the meticulous sourcing of our rare Bulgarian Rose extracts, batches are produced in limited numbers. Reserve your bottle from the upcoming micro-batch.</p>
+                    
+                    <form class="preorder-form" onsubmit="event.preventDefault(); alert('Thank you for reserving your allocation. A luxury specialist will contact you shortly.');">
+                        <div class="input-group">
+                            <input type="text" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Your Email Address" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Submit Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>VARURER</h3>
+                    <p>Elegance in wellness. Refinement in details.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <a href="#about">The Elixir</a>
+                        <a href="#features">Craftsmanship</a>
+                        <a href="#preorder">Pre-Order</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VARURER. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
